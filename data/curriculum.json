@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "voice": "it-IT-ElsaNeural",
   "wordAudioOverrides": {
     "ZIBELLINO": {
@@ -1334,11 +1334,26 @@
     "YAK": {
       "src": "assets/pictures/commons-22106967.jpg"
     },
-    "PILOTA": {
-      "src": "assets/pictures/arasaac-3370.png"
+    "PALMA": {
+      "src": "assets/pictures/arasaac-3138.png"
+    },
+    "PENTOLA": {
+      "src": "assets/pictures/arasaac-3231.png"
     },
     "LIMONATA": {
       "src": "assets/pictures/arasaac-6551.png"
+    },
+    "FLAUTO": {
+      "src": "assets/pictures/arasaac-2396.png"
+    },
+    "BAMBINA": {
+      "src": "assets/pictures/arasaac-32845.png"
+    },
+    "BAMBINO": {
+      "src": "assets/pictures/arasaac-7176.png"
+    },
+    "PILOTA": {
+      "src": "assets/pictures/arasaac-3370.png"
     }
   },
   "pictureCredits": {
@@ -7308,6 +7323,769 @@
       ]
     },
     {
+      "id": "lettura",
+      "type": "lettura",
+      "title": "Leggiamo",
+      "emoji": "📚",
+      "stories": [
+        {
+          "id": "lupo",
+          "letters": [
+            "L",
+            "M",
+            "P"
+          ],
+          "title": {
+            "it": "Il lupo e il maiale",
+            "zh": "狼和小猪"
+          },
+          "scene": {
+            "bg": "prato",
+            "items": [
+              {
+                "word": "LUPO",
+                "emoji": "🐺",
+                "x": 6,
+                "y": 8,
+                "w": 40
+              },
+              {
+                "word": "MAIALE",
+                "emoji": "🐷",
+                "x": 54,
+                "y": 5,
+                "w": 38,
+                "flip": true
+              }
+            ]
+          },
+          "sentences": [
+            {
+              "it": "Il lupo *ama* la palla.",
+              "zh": "狼喜欢球。",
+              "audio": {
+                "slow": "<prosody rate='-35%'>Il lupo ama <break time='120ms'/>la palla.</prosody>",
+                "why": "慢速连读时 “ama la” 被回读成 “ammala”；在中间加 0.12 秒停顿后回读正确。"
+              }
+            },
+            {
+              "it": "Il maiale *ama* la pappa.",
+              "zh": "小猪喜欢糊糊饭。",
+              "audio": {
+                "slow": "<prosody rate='-35%'>Il maiale ama <break time='120ms'/>la pappa.</prosody>",
+                "why": "慢速连读时 “ama la” 被回读成 “ammala”；在中间加 0.12 秒停顿后回读正确。"
+              }
+            },
+            {
+              "it": "Il lupo *ama* il pollo.",
+              "zh": "狼喜欢烤鸡。"
+            },
+            {
+              "it": "Il maiale *ama* il miele.",
+              "zh": "小猪喜欢蜂蜜。"
+            },
+            {
+              "it": "Il lupo *ama* la molla.",
+              "zh": "狼喜欢弹簧。"
+            },
+            {
+              "it": "Il maiale *ama* il polipo.",
+              "zh": "小猪喜欢章鱼。"
+            }
+          ],
+          "exercise": {
+            "type": "abbina",
+            "q": {
+              "it": "Che cosa ama il lupo? E il maiale?",
+              "zh": "狼喜欢什么？小猪呢？"
+            },
+            "groups": [
+              {
+                "word": "LUPO",
+                "emoji": "🐺",
+                "items": [
+                  {
+                    "word": "PALLA",
+                    "emoji": "⚽"
+                  },
+                  {
+                    "word": "POLLO",
+                    "emoji": "🍗"
+                  },
+                  {
+                    "word": "MOLLA",
+                    "emoji": "🌀"
+                  }
+                ]
+              },
+              {
+                "word": "MAIALE",
+                "emoji": "🐷",
+                "items": [
+                  {
+                    "word": "PAPPA",
+                    "emoji": "🥣"
+                  },
+                  {
+                    "word": "MIELE",
+                    "emoji": "🍯"
+                  },
+                  {
+                    "word": "POLIPO",
+                    "emoji": "🐙"
+                  }
+                ]
+              }
+            ],
+            "intrusi": [
+              {
+                "word": "APE",
+                "emoji": "🐝"
+              },
+              {
+                "word": "PIUMA",
+                "emoji": "🪶"
+              },
+              {
+                "word": "MELA",
+                "emoji": "🍎"
+              }
+            ]
+          }
+        },
+        {
+          "id": "palma",
+          "letters": [
+            "L",
+            "M",
+            "P"
+          ],
+          "title": {
+            "it": "Sulla palma",
+            "zh": "在棕榈树上"
+          },
+          "scene": {
+            "bg": "spiaggia",
+            "items": [
+              {
+                "word": "PALMA",
+                "emoji": "🌴",
+                "x": 4,
+                "y": 6,
+                "w": 54
+              },
+              {
+                "word": "POLIPO",
+                "emoji": "🐙",
+                "x": 23,
+                "y": 66,
+                "w": 17
+              },
+              {
+                "word": "PUMA",
+                "emoji": "🐆",
+                "x": 5,
+                "y": 52,
+                "w": 21
+              },
+              {
+                "word": "LAMA",
+                "emoji": "🦙",
+                "x": 37,
+                "y": 56,
+                "w": 20,
+                "flip": true
+              },
+              {
+                "word": "PALLA",
+                "emoji": "⚽",
+                "x": 70,
+                "y": 7,
+                "w": 20
+              },
+              {
+                "word": "MAIALE",
+                "emoji": "🐷",
+                "x": 67,
+                "y": 29,
+                "w": 26,
+                "flip": true
+              }
+            ]
+          },
+          "sentences": [
+            {
+              "it": "Il puma *è* sulla palma.",
+              "zh": "美洲狮在棕榈树上。"
+            },
+            {
+              "it": "Il lama *è* sulla palma.",
+              "zh": "羊驼在棕榈树上。"
+            },
+            {
+              "it": "Il polipo *è* sulla palma!",
+              "zh": "章鱼在棕榈树上！"
+            },
+            {
+              "it": "E il maiale?",
+              "zh": "那小猪呢？"
+            },
+            {
+              "it": "Il maiale *è* sulla palla!",
+              "zh": "小猪在球上！"
+            }
+          ],
+          "exercise": {
+            "type": "scegli",
+            "questions": [
+              {
+                "q": {
+                  "it": "Chi è sulla palla?",
+                  "zh": "谁在球上？"
+                },
+                "correct": {
+                  "word": "MAIALE",
+                  "emoji": "🐷"
+                },
+                "wrong": [
+                  {
+                    "word": "PUMA",
+                    "emoji": "🐆"
+                  },
+                  {
+                    "word": "LAMA",
+                    "emoji": "🦙"
+                  },
+                  {
+                    "word": "POLIPO",
+                    "emoji": "🐙"
+                  }
+                ]
+              },
+              {
+                "q": {
+                  "it": "Dov'è il polipo?",
+                  "zh": "章鱼在哪儿？"
+                },
+                "correct": {
+                  "word": "PALMA",
+                  "emoji": "🌴"
+                },
+                "wrong": [
+                  {
+                    "word": "PALLA",
+                    "emoji": "⚽"
+                  },
+                  {
+                    "word": "MOLLA",
+                    "emoji": "🌀"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "luna",
+          "letters": [
+            "L",
+            "M",
+            "P",
+            "T",
+            "N",
+            "S"
+          ],
+          "title": {
+            "it": "La talpa e la luna",
+            "zh": "鼹鼠和月亮"
+          },
+          "scene": {
+            "bg": "notte",
+            "items": [
+              {
+                "word": "LUNA",
+                "emoji": "🌙",
+                "x": 68,
+                "y": 44,
+                "w": 28,
+                "round": true
+              },
+              {
+                "word": "TETTO",
+                "emoji": "🏠",
+                "x": 12,
+                "y": 0,
+                "w": 48
+              },
+              {
+                "word": "TALPA",
+                "emoji": "🐀",
+                "x": 14,
+                "y": 60,
+                "w": 22
+              },
+              {
+                "word": "TOPO",
+                "emoji": "🐭",
+                "x": 37,
+                "y": 64,
+                "w": 17,
+                "flip": true
+              }
+            ]
+          },
+          "sentences": [
+            {
+              "it": "*È* notte.",
+              "zh": "夜里了。"
+            },
+            {
+              "it": "La talpa *sale* sul tetto.",
+              "zh": "鼹鼠爬上屋顶。"
+            },
+            {
+              "it": "La talpa *saluta* la luna.",
+              "zh": "鼹鼠跟月亮打招呼。"
+            },
+            {
+              "it": "Poi il topo *sale* sul tetto.",
+              "zh": "然后老鼠也爬上屋顶。"
+            },
+            {
+              "it": "La talpa e il topo *salutano* le stelle.",
+              "zh": "鼹鼠和老鼠跟星星打招呼。"
+            }
+          ],
+          "exercise": {
+            "type": "vero",
+            "statements": [
+              {
+                "it": "La talpa sale sul tetto.",
+                "zh": "鼹鼠爬上屋顶。",
+                "ok": true
+              },
+              {
+                "it": "La talpa saluta il sole.",
+                "zh": "鼹鼠跟太阳打招呼。",
+                "ok": false
+              },
+              {
+                "it": "Il topo sale sul letto.",
+                "zh": "老鼠爬上床。",
+                "ok": false
+              },
+              {
+                "it": "La talpa e il topo salutano le stelle.",
+                "zh": "鼹鼠和老鼠跟星星打招呼。",
+                "ok": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "pentola",
+          "letters": [
+            "L",
+            "M",
+            "P",
+            "T",
+            "N",
+            "S"
+          ],
+          "title": {
+            "it": "Nella pentola",
+            "zh": "锅里"
+          },
+          "scene": {
+            "bg": "cucina",
+            "items": [
+              {
+                "word": "NONNA",
+                "emoji": "👵",
+                "x": 4,
+                "y": 14,
+                "w": 27
+              },
+              {
+                "word": "NONNO",
+                "emoji": "👴",
+                "x": 69,
+                "y": 14,
+                "w": 27
+              },
+              {
+                "word": "PENTOLA",
+                "emoji": "🍲",
+                "x": 34,
+                "y": 4,
+                "w": 32
+              },
+              {
+                "word": "PATATA",
+                "emoji": "🥔",
+                "x": 37,
+                "y": 62,
+                "w": 11
+              },
+              {
+                "word": "TAPPO",
+                "emoji": "🍾",
+                "x": 51,
+                "y": 66,
+                "w": 12
+              }
+            ]
+          },
+          "sentences": [
+            {
+              "it": "La nonna *mette* la patata nella pentola.",
+              "zh": "奶奶把土豆放进锅里。"
+            },
+            {
+              "it": "Il nonno *mette* il tappo!",
+              "zh": "爷爷放了瓶塞！"
+            },
+            {
+              "it": "La nonna *mette* il sale.",
+              "zh": "奶奶放盐。"
+            },
+            {
+              "it": "Il nonno *mette* il sasso!",
+              "zh": "爷爷放了石头！"
+            },
+            {
+              "it": "La nonna *mette* la pasta.",
+              "zh": "奶奶放意面。"
+            },
+            {
+              "it": "Il nonno *mette* la penna!",
+              "zh": "爷爷放了圆珠笔！"
+            },
+            {
+              "it": "No, nonno, no!",
+              "zh": "不行，爷爷，不行！"
+            }
+          ],
+          "exercise": {
+            "type": "abbina",
+            "q": {
+              "it": "Che cosa mette la nonna? E il nonno?",
+              "zh": "奶奶放什么？爷爷呢？"
+            },
+            "groups": [
+              {
+                "word": "NONNA",
+                "emoji": "👵",
+                "items": [
+                  {
+                    "word": "PATATA",
+                    "emoji": "🥔"
+                  },
+                  {
+                    "word": "SALE",
+                    "emoji": "🧂"
+                  },
+                  {
+                    "word": "PASTA",
+                    "emoji": "🍝"
+                  }
+                ]
+              },
+              {
+                "word": "NONNO",
+                "emoji": "👴",
+                "items": [
+                  {
+                    "word": "TAPPO",
+                    "emoji": "🍾"
+                  },
+                  {
+                    "word": "SASSO",
+                    "emoji": "🪨"
+                  },
+                  {
+                    "word": "PENNA",
+                    "emoji": "🖊️"
+                  }
+                ]
+              }
+            ],
+            "intrusi": [
+              {
+                "word": "LIMONE",
+                "emoji": "🍋"
+              },
+              {
+                "word": "TONNO",
+                "emoji": "🐠"
+              },
+              {
+                "word": "PANE",
+                "emoji": "🍞"
+              }
+            ]
+          }
+        },
+        {
+          "id": "festa",
+          "letters": [
+            "L",
+            "M",
+            "P",
+            "T",
+            "N",
+            "S",
+            "F",
+            "D"
+          ],
+          "title": {
+            "it": "La festa della fata",
+            "zh": "仙女的派对"
+          },
+          "scene": {
+            "bg": "festa",
+            "items": [
+              {
+                "word": "FATA",
+                "emoji": "🧚‍♀️",
+                "x": 38,
+                "y": 16,
+                "w": 25
+              },
+              {
+                "word": "PANDA",
+                "emoji": "🐼",
+                "x": 2,
+                "y": 4,
+                "w": 23
+              },
+              {
+                "word": "LIMONATA",
+                "emoji": "🥤",
+                "x": 23,
+                "y": 3,
+                "w": 17
+              },
+              {
+                "word": "ELEFANTE",
+                "emoji": "🐘",
+                "x": 63,
+                "y": 20,
+                "w": 34,
+                "flip": true
+              },
+              {
+                "word": "FLAUTO",
+                "emoji": "🎶",
+                "x": 57,
+                "y": 12,
+                "w": 12
+              },
+              {
+                "word": "TOPO",
+                "emoji": "🐭",
+                "x": 72,
+                "y": 2,
+                "w": 14
+              },
+              {
+                "word": "PANINO",
+                "emoji": "🥪",
+                "x": 85,
+                "y": 2,
+                "w": 13
+              }
+            ]
+          },
+          "sentences": [
+            {
+              "it": "La fata *fa* una festa.",
+              "zh": "仙女开派对。"
+            },
+            {
+              "it": "Il panda *fa* la limonata.",
+              "zh": "熊猫做柠檬水。"
+            },
+            {
+              "it": "Il topo *fa* i panini.",
+              "zh": "老鼠做三明治。"
+            },
+            {
+              "it": "L'elefante *suona* il flauto.",
+              "zh": "大象吹笛子。"
+            },
+            {
+              "it": "L'elfo si *tuffa* nella limonata!",
+              "zh": "小精灵跳进柠檬水里！"
+            },
+            {
+              "it": "Che festa!",
+              "zh": "多棒的派对！"
+            }
+          ],
+          "exercise": {
+            "type": "scegli",
+            "questions": [
+              {
+                "q": {
+                  "it": "Chi si tuffa nella limonata?",
+                  "zh": "谁跳进了柠檬水里？"
+                },
+                "correct": {
+                  "word": "ELFO",
+                  "emoji": "🧝"
+                },
+                "wrong": [
+                  {
+                    "word": "PANDA",
+                    "emoji": "🐼"
+                  },
+                  {
+                    "word": "TOPO",
+                    "emoji": "🐭"
+                  },
+                  {
+                    "word": "ELEFANTE",
+                    "emoji": "🐘"
+                  }
+                ]
+              },
+              {
+                "q": {
+                  "it": "Che cosa fa il topo?",
+                  "zh": "老鼠做什么？"
+                },
+                "correct": {
+                  "word": "PANINO",
+                  "emoji": "🥪"
+                },
+                "wrong": [
+                  {
+                    "word": "LIMONATA",
+                    "emoji": "🥤"
+                  },
+                  {
+                    "word": "FLAUTO",
+                    "emoji": "🎶"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "tenda",
+          "letters": [
+            "L",
+            "M",
+            "P",
+            "T",
+            "N",
+            "S",
+            "F",
+            "D"
+          ],
+          "title": {
+            "it": "Notte in tenda",
+            "zh": "帐篷里的夜晚"
+          },
+          "scene": {
+            "bg": "notte",
+            "items": [
+              {
+                "word": "LUNA",
+                "emoji": "🌙",
+                "x": 76,
+                "y": 56,
+                "w": 21,
+                "round": true
+              },
+              {
+                "word": "TENDA",
+                "emoji": "⛺",
+                "x": 1,
+                "y": 2,
+                "w": 46
+              },
+              {
+                "word": "BAMBINA",
+                "emoji": "👧",
+                "x": 40,
+                "y": 2,
+                "w": 27
+              },
+              {
+                "word": "BAMBINO",
+                "emoji": "👦",
+                "x": 57,
+                "y": 2,
+                "w": 27
+              },
+              {
+                "word": "LAMPADA",
+                "emoji": "💡",
+                "x": 77,
+                "y": 3,
+                "w": 17
+              }
+            ]
+          },
+          "sentences": [
+            {
+              "it": "Ada e Dino *sono* in tenda.",
+              "zh": "Ada 和 Dino 在帐篷里。",
+              "audio": {
+                "normal": "Ada <break time='120ms'/>e Dino sono in tenda.",
+                "slow": "<prosody rate='-35%'>Ada <break time='120ms'/>e Dino <break time='120ms'/>sono in tenda.</prosody>",
+                "why": "“Ada e Dino” 连读时 e 听不清（回读成 Ada Idino）；加 0.12 秒停顿后回读正确。请重点听 e 清不清楚。"
+              }
+            },
+            {
+              "it": "Ada *sente* un suono.",
+              "zh": "Ada 听到一个声音。"
+            },
+            {
+              "it": "«È un lupo?» *domanda* Dino.",
+              "zh": "“是狼吗？”Dino 问。"
+            },
+            {
+              "it": "Dino *tiene* la lampada.",
+              "zh": "Dino 拿着灯。"
+            },
+            {
+              "it": "Non è un lupo: *è* la mamma con i panini!",
+              "zh": "不是狼，是妈妈带着三明治来了！"
+            }
+          ],
+          "exercise": {
+            "type": "vero",
+            "statements": [
+              {
+                "it": "Ada e Dino sono in tenda.",
+                "zh": "Ada 和 Dino 在帐篷里。",
+                "ok": true
+              },
+              {
+                "it": "Ada sente un tuono.",
+                "zh": "Ada 听到打雷。",
+                "ok": false
+              },
+              {
+                "it": "La mamma è un lupo.",
+                "zh": "妈妈是一只狼。",
+                "ok": false
+              },
+              {
+                "it": "Dino tiene la lampada.",
+                "zh": "Dino 拿着灯。",
+                "ok": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "mix",
       "title": "Mescola le sillabe",
       "emoji": "🎲",
@@ -7406,7 +8184,9 @@
     "which_house": "In quale casa entra?",
     "make_word": "Unisci le sillabe!",
     "listen_write": "Ascolta e scrivi!",
-    "collega": "Collega ogni parola alla sua immagine!"
+    "collega": "Collega ogni parola alla sua immagine!",
+    "lettura_abbina": "Scegli un personaggio, poi tocca le sue cose!",
+    "lettura_vero": "Leggi ogni frase. È giusta? Sì o no?"
   },
   "confusable": {
     "M": [

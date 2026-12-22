@@ -9208,5 +9208,925 @@
   "bytes": 17612,
   "ts": "2026-09-23 06:55",
   "manual": "parent-approved 2026-09-23 (new-words-2026-09-23)"
+ },
+ "read-lupo-title": {
+  "hash": "91a336a449c4",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il lupo e il maiale.",
+  "qa": "ok",
+  "stt": "Il lupo e il maiale.",
+  "bytes": 19340,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-1": {
+  "hash": "e93caecc01e8",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il lupo ama la palla.",
+  "qa": "ok",
+  "stt": "Il lupo a malapalla.",
+  "bytes": 19052,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-1-slow": {
+  "hash": "6533de631b21",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il lupo ama <break time='120ms'/>la palla.</prosody>",
+  "qa": "ok",
+  "stt": "Il lupo ama la palla.",
+  "bytes": 32012,
+  "ts": "2026-12-22 11:26",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-2": {
+  "hash": "f0e282edf595",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il maiale ama la pappa.",
+  "qa": "ok",
+  "stt": "Il maiale ama la pappa?",
+  "bytes": 20492,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-2-slow": {
+  "hash": "ea10b9f88f10",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il maiale ama <break time='120ms'/>la pappa.</prosody>",
+  "qa": "ok",
+  "stt": "Il maiale ama la pappa?",
+  "bytes": 34028,
+  "ts": "2026-12-22 11:26",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-3": {
+  "hash": "e8715efc2920",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il lupo ama il pollo.",
+  "qa": "ok",
+  "stt": "Il lupo ama il pollo.",
+  "bytes": 19052,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-3-slow": {
+  "hash": "6ecccfa0d79d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il lupo ama il pollo.</prosody>",
+  "qa": "ok",
+  "stt": "Il lupo ama il pollo.",
+  "bytes": 27692,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-4": {
+  "hash": "3dac5e783cd5",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il maiale ama il miele.",
+  "qa": "ok",
+  "stt": "Il maiale ama il miele.",
+  "bytes": 20204,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-4-slow": {
+  "hash": "825b36229498",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il maiale ama il miele.</prosody>",
+  "qa": "ok",
+  "stt": "Il maiale ama il miele.",
+  "bytes": 29132,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-5": {
+  "hash": "5cab7f46e04b",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il lupo ama la molla.",
+  "qa": "ok",
+  "stt": "Il lupo a malamolla.",
+  "bytes": 18764,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-5-slow": {
+  "hash": "4b3888fb86cd",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il lupo ama la molla.</prosody>",
+  "qa": "ok",
+  "stt": "Il lupo a mala molla.",
+  "bytes": 27116,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-6": {
+  "hash": "7c11493adbb9",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il maiale ama il polipo.",
+  "qa": "ok",
+  "stt": "Il maiale ama il polipo.",
+  "bytes": 21356,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-6-slow": {
+  "hash": "e33a064d631e",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il maiale ama il polipo.</prosody>",
+  "qa": "ok",
+  "stt": "Il maiale ama il polipo.",
+  "bytes": 31148,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-lupo-q1": {
+  "hash": "cfa07ebe9b0c",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Che cosa ama il lupo? E il maiale?",
+  "qa": "ok",
+  "stt": "Che cosa ama il lupo e il maiale?",
+  "bytes": 33164,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-title": {
+  "hash": "a5814341b697",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Sulla palma.",
+  "qa": "ok",
+  "stt": "Sulla Palma.",
+  "bytes": 14444,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-1": {
+  "hash": "eb986949f5fb",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il puma è sulla palma.",
+  "qa": "ok",
+  "stt": "Il Puma è sulla Palma.",
+  "bytes": 21068,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-1-slow": {
+  "hash": "f50ccf36c09d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il puma è sulla palma.</prosody>",
+  "qa": "ok",
+  "stt": "Il Puma è sulla Palma.",
+  "bytes": 30860,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-2": {
+  "hash": "ec571c7acef0",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il lama è sulla palma.",
+  "qa": "ok",
+  "stt": "Il lama è sulla Palma.",
+  "bytes": 21068,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-2-slow": {
+  "hash": "44a8dbf5820a",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il lama è sulla palma.</prosody>",
+  "qa": "ok",
+  "stt": "Il lama è sulla Palma.",
+  "bytes": 30572,
+  "ts": "2026-12-22 11:23",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-3": {
+  "hash": "e1bf3b006f96",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il polipo è sulla palma!",
+  "qa": "ok",
+  "stt": "Il polipo è sulla Palma.",
+  "bytes": 23660,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-3-slow": {
+  "hash": "164a778822d5",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il polipo è sulla palma!</prosody>",
+  "qa": "ok",
+  "stt": "Il polipo è sulla Palma.",
+  "bytes": 34892,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-4": {
+  "hash": "b579a28e16bd",
+  "voice": "it-IT-ElsaNeural",
+  "text": "E il maiale?",
+  "qa": "ok",
+  "stt": "E il maiale?",
+  "bytes": 14732,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-4-slow": {
+  "hash": "a9f4750307ea",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>E il maiale?</prosody>",
+  "qa": "ok",
+  "stt": "E il maiale?",
+  "bytes": 20780,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-5": {
+  "hash": "1cca45db5707",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il maiale è sulla palla!",
+  "qa": "ok",
+  "stt": "Il maiale è sulla palla.",
+  "bytes": 23660,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-5-slow": {
+  "hash": "03490ea08890",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il maiale è sulla palla!</prosody>",
+  "qa": "ok",
+  "stt": "Il maiale è sulla palla.",
+  "bytes": 34316,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-q1": {
+  "hash": "e6f8f4968dad",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Chi è sulla palla?",
+  "qa": "ok",
+  "stt": "Chi è sulla palla?",
+  "bytes": 15884,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-palma-q2": {
+  "hash": "b54c30805bb4",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Dov'è il polipo?",
+  "qa": "ok",
+  "stt": "Dov'è il polipo?",
+  "bytes": 17324,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "word-palma": {
+  "hash": "3a55b598e60d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Palma.",
+  "qa": "ok",
+  "stt": "Palma.",
+  "bytes": 11564,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-title": {
+  "hash": "f25c3a51b538",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La talpa e la luna.",
+  "qa": "ok",
+  "stt": "La talpa e la luna.",
+  "bytes": 19052,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-1": {
+  "hash": "5309a88ac2f3",
+  "voice": "it-IT-ElsaNeural",
+  "text": "È notte.",
+  "qa": "ok",
+  "stt": "È notte.",
+  "bytes": 12428,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-1-slow": {
+  "hash": "8a76b1937d8b",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>È notte.</prosody>",
+  "qa": "ok",
+  "stt": "È notte.",
+  "bytes": 17324,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-2": {
+  "hash": "17247ade3dd1",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La talpa sale sul tetto.",
+  "qa": "ok",
+  "stt": "La talpa sale sul tetto.",
+  "bytes": 23372,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-2-slow": {
+  "hash": "273d2f4570ef",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La talpa sale sul tetto.</prosody>",
+  "qa": "ok",
+  "stt": "La talpa sale sul tetto.",
+  "bytes": 34316,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-3": {
+  "hash": "b72313890a33",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La talpa saluta la luna.",
+  "qa": "ok",
+  "stt": "La talpa saluta la luna.",
+  "bytes": 23084,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-3-slow": {
+  "hash": "79922d7c43ad",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La talpa saluta la luna.</prosody>",
+  "qa": "ok",
+  "stt": "La talpa saluta la luna.",
+  "bytes": 33452,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-4": {
+  "hash": "aa2dfc4f1f26",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Poi il topo sale sul tetto.",
+  "qa": "ok",
+  "stt": "Poi il topo sale sul tetto.",
+  "bytes": 24236,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-4-slow": {
+  "hash": "cf6c4a299c98",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Poi il topo sale sul tetto.</prosody>",
+  "qa": "ok",
+  "stt": "Poi il topo sale sul tetto.",
+  "bytes": 35468,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-5": {
+  "hash": "7ab5055d3fca",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La talpa e il topo salutano le stelle.",
+  "qa": "ok",
+  "stt": "La talpa e il topo salutano le stelle.",
+  "bytes": 31724,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-5-slow": {
+  "hash": "1d17dffa73b9",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La talpa e il topo salutano le stelle.</prosody>",
+  "qa": "ok",
+  "stt": "La talpa e il topo salutano le stelle.",
+  "bytes": 46988,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-v2": {
+  "hash": "4920dff6c803",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La talpa saluta il sole.",
+  "qa": "ok",
+  "stt": "La talpa saluta il sole?",
+  "bytes": 22508,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-v2-slow": {
+  "hash": "3f3b8d1397bb",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La talpa saluta il sole.</prosody>",
+  "qa": "ok",
+  "stt": "La talpa saluta il sole?",
+  "bytes": 32876,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-v3": {
+  "hash": "84cd6a19b6df",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il topo sale sul letto.",
+  "qa": "ok",
+  "stt": "Il topo sale sul letto.",
+  "bytes": 22796,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-luna-v3-slow": {
+  "hash": "443715349a06",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il topo sale sul letto.</prosody>",
+  "qa": "ok",
+  "stt": "Il topo sale sul letto.",
+  "bytes": 33164,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-title": {
+  "hash": "fb4838738d49",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Nella pentola.",
+  "qa": "ok",
+  "stt": "Nella pentola.",
+  "bytes": 15020,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-1": {
+  "hash": "a77b58cfd045",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La nonna mette la patata nella pentola.",
+  "qa": "ok",
+  "stt": "La nonna mette la patata nella pentola.",
+  "bytes": 29132,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-1-slow": {
+  "hash": "9032c9d3a98c",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La nonna mette la patata nella pentola.</prosody>",
+  "qa": "ok",
+  "stt": "La nonna mette la patata nella pentola.",
+  "bytes": 42956,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-2": {
+  "hash": "54b20dd3196a",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il nonno mette il tappo!",
+  "qa": "ok",
+  "stt": "Il nonno mette il tappo.",
+  "bytes": 21356,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-2-slow": {
+  "hash": "43b31dcfee42",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il nonno mette il tappo!</prosody>",
+  "qa": "ok",
+  "stt": "Il nonno mette il tappo.",
+  "bytes": 31148,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-3": {
+  "hash": "3f8970f830b5",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La nonna mette il sale.",
+  "qa": "ok",
+  "stt": "La nonna mette il sale.",
+  "bytes": 20780,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-3-slow": {
+  "hash": "52203e6f2f50",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La nonna mette il sale.</prosody>",
+  "qa": "ok",
+  "stt": "La nonna mette il sale.",
+  "bytes": 30284,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-4": {
+  "hash": "c983b0ab8f7d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il nonno mette il sasso!",
+  "qa": "ok",
+  "stt": "Il nonno mette il sasso.",
+  "bytes": 22220,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-4-slow": {
+  "hash": "45687cca66cd",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il nonno mette il sasso!</prosody>",
+  "qa": "ok",
+  "stt": "Il nonno mette il sasso.",
+  "bytes": 32588,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-5": {
+  "hash": "252f4805eb46",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La nonna mette la pasta.",
+  "qa": "ok",
+  "stt": "La nonna mette la pasta.",
+  "bytes": 21068,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-5-slow": {
+  "hash": "2aaf475c5ad4",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La nonna mette la pasta.</prosody>",
+  "qa": "ok",
+  "stt": "La nonna mette la pasta.",
+  "bytes": 30572,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-6": {
+  "hash": "bd5af603040e",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il nonno mette la penna!",
+  "qa": "ok",
+  "stt": "Il nonno mette la penna.",
+  "bytes": 21644,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-6-slow": {
+  "hash": "366c52969218",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il nonno mette la penna!</prosody>",
+  "qa": "ok",
+  "stt": "Il nonno mette la penna.",
+  "bytes": 31724,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-7": {
+  "hash": "e862ef340689",
+  "voice": "it-IT-ElsaNeural",
+  "text": "No, nonno, no!",
+  "qa": "ok",
+  "stt": "No, nonno, no.",
+  "bytes": 26828,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-7-slow": {
+  "hash": "bfff31ff9a17",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>No, nonno, no!</prosody>",
+  "qa": "ok",
+  "stt": "No, nonno, no.",
+  "bytes": 39500,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-pentola-q1": {
+  "hash": "feae116b378d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Che cosa mette la nonna? E il nonno?",
+  "qa": "ok",
+  "stt": "Che cosa mette la nonna e il nonno?",
+  "bytes": 30860,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-title": {
+  "hash": "fb78ce38788a",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La festa della fata.",
+  "qa": "ok",
+  "stt": "La festa della Fata.",
+  "bytes": 18188,
+  "ts": "2026-12-22 11:24",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-1": {
+  "hash": "30c987183a6d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La fata fa una festa.",
+  "qa": "ok",
+  "stt": "La fata fa una festa.",
+  "bytes": 20204,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-1-slow": {
+  "hash": "bedaaa8fad11",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La fata fa una festa.</prosody>",
+  "qa": "ok",
+  "stt": "La fata fa una festa.",
+  "bytes": 29420,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-2": {
+  "hash": "a8feea6cf15d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il panda fa la limonata.",
+  "qa": "ok",
+  "stt": "Il Panda fa la limonata.",
+  "bytes": 21932,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-2-slow": {
+  "hash": "a01d449a26d8",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il panda fa la limonata.</prosody>",
+  "qa": "ok",
+  "stt": "Il Panda fa la limonata.",
+  "bytes": 32012,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-3": {
+  "hash": "ea1970712dc4",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Il topo fa i panini.",
+  "qa": "ok",
+  "stt": "Il topo fa i panini?",
+  "bytes": 19916,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-3-slow": {
+  "hash": "8b5f27c93623",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Il topo fa i panini.</prosody>",
+  "qa": "ok",
+  "stt": "Il topo fa i panini?",
+  "bytes": 28556,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-4": {
+  "hash": "6d60cfe08b73",
+  "voice": "it-IT-ElsaNeural",
+  "text": "L'elefante suona il flauto.",
+  "qa": "ok",
+  "stt": "L'elefante suona il flauto.",
+  "bytes": 25100,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-4-slow": {
+  "hash": "7961eda18c8c",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>L'elefante suona il flauto.</prosody>",
+  "qa": "ok",
+  "stt": "L'elefante suona il flauto.",
+  "bytes": 36620,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-5": {
+  "hash": "90178c1e6bea",
+  "voice": "it-IT-ElsaNeural",
+  "text": "L'elfo si tuffa nella limonata!",
+  "qa": "ok",
+  "stt": "L'Elfo si tuffa nella limonata.",
+  "bytes": 26540,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-5-slow": {
+  "hash": "f948d0a2acce",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>L'elfo si tuffa nella limonata!</prosody>",
+  "qa": "ok",
+  "stt": "L'Elfo si tuffa nella limonata.",
+  "bytes": 38924,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-6": {
+  "hash": "536892236613",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Che festa!",
+  "qa": "ok",
+  "stt": "Che festa.",
+  "bytes": 13292,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-6-slow": {
+  "hash": "ab5a688f78dc",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Che festa!</prosody>",
+  "qa": "ok",
+  "stt": "Che festa.",
+  "bytes": 18476,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-q1": {
+  "hash": "eab6fc5961aa",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Chi si tuffa nella limonata?",
+  "qa": "ok",
+  "stt": "Chi si tuffa nella limonata?",
+  "bytes": 21932,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-festa-q2": {
+  "hash": "5ba1a29e9a49",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Che cosa fa il topo?",
+  "qa": "ok",
+  "stt": "Che cosa fa il topo?",
+  "bytes": 18188,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "word-flauto": {
+  "hash": "eb3a18197bfd",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Flauto.",
+  "qa": "ok",
+  "stt": "Flauto.",
+  "bytes": 12140,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-title": {
+  "hash": "f549fb12227b",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Notte in tenda.",
+  "qa": "ok",
+  "stt": "Notte intenda.",
+  "bytes": 16748,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-1": {
+  "hash": "5a4f346876b0",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Ada <break time='120ms'/>e Dino sono in tenda.",
+  "qa": "ok",
+  "stt": "Ada e Dino sono intenda.",
+  "bytes": 26252,
+  "ts": "2026-12-22 11:26",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-1-slow": {
+  "hash": "71929ed23786",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Ada <break time='120ms'/>e Dino <break time='120ms'/>sono in tenda.</prosody>",
+  "qa": "ok",
+  "stt": "Ada e Dino sono in tenda.",
+  "bytes": 41516,
+  "ts": "2026-12-22 11:26",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-2": {
+  "hash": "e445e0f457f3",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Ada sente un suono.",
+  "qa": "ok",
+  "stt": "Ada sente un suono.",
+  "bytes": 19628,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-2-slow": {
+  "hash": "4ebba4d33df4",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Ada sente un suono.</prosody>",
+  "qa": "ok",
+  "stt": "Ada sente un suono.",
+  "bytes": 28556,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-3": {
+  "hash": "42e66f45b662",
+  "voice": "it-IT-ElsaNeural",
+  "text": "«È un lupo?» domanda Dino.",
+  "qa": "ok",
+  "stt": "È un lupo, domanda Dino.",
+  "bytes": 27116,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-3-slow": {
+  "hash": "796248e3e8c4",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>«È un lupo?» domanda Dino.</prosody>",
+  "qa": "ok",
+  "stt": "È un lupo, domanda Dino.",
+  "bytes": 39788,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-4": {
+  "hash": "530163826168",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Dino tiene la lampada.",
+  "qa": "ok",
+  "stt": "Dino tiene la lampada.",
+  "bytes": 20204,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-4-slow": {
+  "hash": "0596108109b3",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Dino tiene la lampada.</prosody>",
+  "qa": "ok",
+  "stt": "Dino tiene la lampada.",
+  "bytes": 29420,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-5": {
+  "hash": "f569f1ef3aa1",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Non è un lupo: è la mamma con i panini!",
+  "qa": "ok",
+  "stt": "Non è un lupo, è la mamma con i panini.",
+  "bytes": 35180,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-5-slow": {
+  "hash": "cd07a46a9503",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Non è un lupo: è la mamma con i panini!</prosody>",
+  "qa": "ok",
+  "stt": "Non è un lupo, è la mamma con i panini.",
+  "bytes": 52172,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-v2": {
+  "hash": "025366509f0e",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Ada sente un tuono.",
+  "qa": "ok",
+  "stt": "Ada sente un tuono.",
+  "bytes": 19052,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-v2-slow": {
+  "hash": "1e4efe76cb2d",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>Ada sente un tuono.</prosody>",
+  "qa": "ok",
+  "stt": "Ada sente un tuono.",
+  "bytes": 27116,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-v3": {
+  "hash": "f68479e50e64",
+  "voice": "it-IT-ElsaNeural",
+  "text": "La mamma è un lupo.",
+  "qa": "ok",
+  "stt": "La mamma è un lupo.",
+  "bytes": 17900,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "read-tenda-v3-slow": {
+  "hash": "88e12df80e2a",
+  "voice": "it-IT-ElsaNeural",
+  "text": "<prosody rate='-35%'>La mamma è un lupo.</prosody>",
+  "qa": "ok",
+  "stt": "La mamma è un lupo.",
+  "bytes": 25964,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "ui-lettura_abbina": {
+  "hash": "1090d827393b",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Scegli un personaggio, poi tocca le sue cose!",
+  "qa": "ok",
+  "stt": "Scegli un personaggio, poi tocca le sue cose.",
+  "bytes": 38636,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
+ },
+ "ui-lettura_vero": {
+  "hash": "cd3bd12b58a0",
+  "voice": "it-IT-ElsaNeural",
+  "text": "Leggi ogni frase. È giusta? Sì o no?",
+  "qa": "ok",
+  "stt": "Leggi ogni frase è giusta, sì o no?",
+  "bytes": 40940,
+  "ts": "2026-12-22 11:25",
+  "manual": "parent-approved 2026-12-22 (lettura-2026-12-22)"
  }
 }

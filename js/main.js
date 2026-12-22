@@ -1,6 +1,7 @@
 // 启动 + 路由 + 更新管理
 import * as A from './audio.js';
 import * as V from './views.js';
+import * as R from './lettura.js';
 
 let state = { screen: 'splash' };
 let started = false;   // 点过 GIOCA 后为 true (决定更新是静默应用还是出提示)
@@ -22,6 +23,9 @@ function render() {
   if (s.screen === 'casa') return V.renderCasa(s.unitId, s.idx);
   if (s.screen === 'parole') return V.renderParole(s.unitId, s.idx);
   if (s.screen === 'speciale') return V.renderSpeciale(s.unitId, s.idx);
+  if (s.screen === 'lettura') return R.renderLettura(s.unitId);
+  if (s.screen === 'storia') return R.renderStoria(s.unitId, s.idx);
+  if (s.screen === 'esercizio') return R.renderEsercizio(s.unitId, s.idx);
   if (s.screen === 'mix') return V.renderMix(s);
   if (s.screen === 'dettato') return V.renderDettato(s);
   if (s.screen === 'collega') return V.renderCollega(s);

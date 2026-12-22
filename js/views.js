@@ -12,6 +12,7 @@ let state = null;    // 当前屏幕 (纠错标记记录“在哪一关”)
 export function init(curriculum, navigate) { CUR = curriculum; go = navigate; }
 export function noteState(s) { state = s; }
 export function curriculum() { return CUR; }
+export function navigate(next) { go(next); }
 
 export function h(tag, props = {}, ...kids) {
   const el = document.createElement(tag);
@@ -28,12 +29,12 @@ export function h(tag, props = {}, ...kids) {
 const app = () => document.getElementById('app');
 const praise = () => 'ui-brava' + (1 + Math.floor(Math.random() * 4));
 // 与音频管线一致的 id 转写: 去重音、只留 a-z0-9 (PAPÀ -> word-papa)
-const slug = (w) => w.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
-const pickN = (arr, n) => [...arr].sort(() => Math.random() - 0.5).slice(0, n);
+export const slug = (w) => w.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
+export const pickN = (arr, n) => [...arr].sort(() => Math.random() - 0.5).slice(0, n);
 
 // 词图唯一入口: 课程 pictures 映射优先 (公共图库单图 src, 或原创图集的格子);
 // 没有映射的词 (概念词等) 和图片加载失败时显示 emoji。各页面不要自己硬编码图片。
-function pictureFor(w, cls) {
+export function pictureFor(w, cls) {
   const word = w?.word || '';
   const pic = word ? CUR?.pictures?.[word] : null;
   const emoji = () => h('span', { class: `${cls} emoji-visual`, role: 'img', 'aria-label': word, 'data-word': word }, w?.emoji || '');
@@ -62,7 +63,7 @@ function confetti() {
   }
 }
 
-function topbar(title, backState) {
+export function topbar(title, backState) {
   return h('div', { class: 'topbar' },
     h('button', { class: 'back', onclick: () => { A.stopAll(); go(backState); } }, '⬅️'),
     h('div', { class: 'title' }, title),
@@ -73,7 +74,7 @@ function topbar(title, backState) {
 
 // ---------- 纠错标记 (家长陪练时用; 家长区开关, 界面用中文) ----------
 const SCREEN_ZH = { vocale: '元音', conosci: '认识字母', sillabe: '音节', casa: '声音房子', parole: '拼词',
-  speciale: '特殊组合', mix: '混合拼词', dettato: '听写', collega: '连线', unit: '单元菜单' };
+  speciale: '特殊组合', mix: '混合拼词', dettato: '听写', collega: '连线', unit: '单元菜单', lettura: '阅读篇目', storia: '阅读短文', esercizio: '阅读练习' };
 const KIND_BUTTONS = [['audio', '🔊 读音不对'], ['picture', '🖼️ 图不对'], ['word', '📝 词不合适'], ['other', '💬 其他']];
 
 function flagContext() {
@@ -89,6 +90,8 @@ function flagContext() {
     mix: () => s.words?.[i]?.word,
     dettato: () => s.items?.[i],
     collega: () => `第 ${(s.r || 0) + 1} 轮`,
+    storia: () => u?.stories?.[i]?.title.it,
+    esercizio: () => u?.stories?.[i]?.title.it,
   }[s.screen]?.() || null;
   return { screen: s.screen || null, unit: u?.id || null, item,
     place: [u?.title, SCREEN_ZH[s.screen] || s.screen, item].filter(Boolean).join(' › ') };
@@ -146,7 +149,7 @@ function openFlagSheet() {
 }
 
 let celebrating = false;
-async function celebrate(key, backState) {
+export async function celebrate(key, backState) {
   // 防止一轮结尾连点在异步音效/贴纸弹窗期间重复领奖。
   if (celebrating) return;
   celebrating = true;
@@ -242,10 +245,10 @@ export function renderHome() {
     const solo = ['mix', 'dettato', 'collega', 'speciale'].includes(u.type);   // 单关板块, 无子菜单
     const total = u.type === 'vocali'
       ? u.letters.length + (u.casa ? 1 : 0)
-      : (u.type === 'speciale' ? u.groups.length : (solo ? 1 : 4));
+      : (u.type === 'speciale' ? u.groups.length : (u.type === 'lettura' ? u.stories.length : (solo ? 1 : 4)));
     const dest = u.type === 'speciale'
       ? { screen: 'speciale', unitId: u.id, idx: 0 }
-      : (solo ? { screen: u.type, idx: 0 } : { screen: 'unit', unitId: u.id });
+      : (u.type === 'lettura' ? { screen: 'lettura', unitId: u.id } : solo ? { screen: u.type, idx: 0 } : { screen: 'unit', unitId: u.id });
     const firstAnchor = u.type === 'consonante' ? u.sillabe?.[0]?.anchor : null;
     const unitVisual = firstAnchor && CUR.pictures?.[firstAnchor.word]
       ? firstAnchor : { word: u.title, emoji: u.emoji };
