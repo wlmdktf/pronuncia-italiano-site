@@ -1,5 +1,5 @@
-// Leggiamo: 阅读短文 (单元类型 lettura)。孩子先自己读; 句子从不自动播放, 点了才读 (正常 / 慢速)。
-// 每篇末尾一个练习: abbina 按人物归类 (含干扰物) / scegli 选人选图 / vero 句子对不对。答错只抖一下, 可一直再试。
+// Leggiamo: 阅读短文 (单元类型 lettura)。短文和练习在同一页: 短文没有读音, 孩子自己读; 练习区 (问题 / 图卡 / 判断句) 点了才读。
+// 每篇一个练习: abbina 按人物归类 (含干扰物) / scegli 选人选图 / vero 句子对不对。答错只抖一下, 可一直再试。
 import * as A from './audio.js';
 import * as P from './progress.js';
 import { h, slug, pickN, pictureFor, topbar, celebrate, curriculum, navigate } from './views.js';
@@ -8,7 +8,7 @@ const upper = (text) => text.replaceAll('*', '').toUpperCase();
 const storyKey = (unit, story) => `${unit.id}:${story.id}`;
 const unitOf = (unitId) => curriculum().units.find(u => u.id === unitId);
 
-// 判断句跟正文某句一字不差时直接用正文的音频 (与 scripts/generate_audio.py 同一规则)
+// 判断句跟正文某句一字不差时用正文那句的音频 ID (与 scripts/generate_audio.py 同一规则)
 export function statementAudio(story, n) {
   const plain = (s) => s.it.replaceAll('*', '');
   const same = story.sentences.findIndex(s => plain(s) === plain(story.exercise.statements[n]));
@@ -47,6 +47,7 @@ async function playLine(row, id) {
   if (row.playMark === mine) row.classList.remove('playing');
 }
 
+// 练习里的判断句: 带读音 (正常 / 慢速)
 function sentenceLine(marked, id) {
   const row = h('div', { class: 'r-line' });
   row.append(
@@ -57,7 +58,7 @@ function sentenceLine(marked, id) {
 }
 
 const storyLines = (story) => h('div', { class: 'r-lines' },
-  ...story.sentences.map((s, i) => sentenceLine(s.it, `read-${story.id}-${i + 1}`)));
+  ...story.sentences.map(s => h('p', { class: 'r-read' }, sentenceText(s.it))));
 
 // ---------- 篇目 ----------
 export function renderLettura(unitId) {
@@ -74,62 +75,38 @@ export function renderLettura(unitId) {
 }
 const app = () => document.getElementById('app');
 
-// ---------- 正文 ----------
+// ---------- 短文 + 练习 (同一页) ----------
 export function renderStoria(unitId, idx) {
   const u = unitOf(unitId);
   const story = u.stories[idx];
-  app().replaceChildren(
-    topbar(u.title, { screen: 'lettura', unitId }),
-    h('div', { class: 'stage r-stage' },
-      h('div', { class: 'r-page' },
-        h('div', { class: 'r-head' },
-          letterChips(story.letters),
-          h('button', { class: 'r-title', onclick: () => A.play(`read-${story.id}-title`) }, upper(story.title.it)),
-          renderScene(story.scene)),
-        storyLines(story)),
-      h('div', { class: 'nav-row' },
-        h('button', { class: 'round-btn primary', 'aria-label': 'Gioca', onclick: () => {
-          A.stopAll();
-          navigate({ screen: 'esercizio', unitId, idx });
-        } }, '➡️'))));
-}
-
-function openStory(story) {
-  const ov = document.getElementById('overlay');
-  const close = () => { A.stopAll(); ov.replaceChildren(); };
-  ov.replaceChildren(h('div', { class: 'modal r-modal' },
-    h('button', { class: 'close-x', 'aria-label': 'Chiudi', onclick: close }, '✖️'),
-    h('h2', { class: 'r-title' }, upper(story.title.it)),
-    storyLines(story)));
-}
-
-// ---------- 练习 ----------
-export function renderEsercizio(unitId, idx) {
-  const u = unitOf(unitId);
-  const story = u.stories[idx];
   const ex = story.exercise;
-  const reread = h('button', { class: 'round-btn', 'aria-label': 'Rileggi', onclick: () => openStory(story) }, '📖');
-  const stage = h('div', { class: 'stage' });
-
+  const stage = h('div', { class: `r-ex r-${ex.type}` });
   const ctx = {
     story, stage,
     alive: () => stage.isConnected,
     finish: () => { if (stage.isConnected) celebrate(storyKey(u, story), { screen: 'lettura', unitId }); },
     wrong: (el) => {
       A.sfx('no');
-      for (const [node, cls] of [[el, 'no'], [reread, 'hint']]) {   // 抖一下, 同时提醒可以回去再读
-        node.classList.remove(cls); void node.offsetWidth; node.classList.add(cls);
-      }
+      el.classList.remove('no'); void el.offsetWidth; el.classList.add('no');
     },
   };
-  const nav = h('div', { class: 'nav-row' }, reread);
-  app().replaceChildren(topbar(upper(story.title.it), { screen: 'storia', unitId, idx }), stage);
-  ({ abbina, scegli, vero })[ex.type](ex, ctx, nav);
+  app().replaceChildren(
+    topbar(u.title, { screen: 'lettura', unitId }),
+    h('div', { class: 'stage r-stage' },
+      h('div', { class: 'r-page' },
+        h('div', { class: 'r-head' },
+          letterChips(story.letters),
+          h('h1', { class: 'r-title' }, upper(story.title.it)),
+          renderScene(story.scene)),
+        storyLines(story),
+        stage)));
+  ({ abbina, scegli, vero })[ex.type](ex, ctx);
 }
 
+// 问题不自动播放, 免得打断孩子读短文; 点 🔊 才读
 const prompt = (text, ids) => h('button', { class: 'chip big r-prompt', onclick: () => A.playSeq(ids, 300) }, '🔊 ', text);
 
-function abbina(ex, ctx, nav) {
+function abbina(ex, ctx) {
   const ids = ['ui-lettura_abbina', `read-${ctx.story.id}-q1`];
   const total = ex.groups.reduce((n, g) => n + g.items.length, 0);
   let brush = null;
@@ -162,15 +139,13 @@ function abbina(ex, ctx, nav) {
     });
     return card;
   }));
-  ctx.stage.classList.add('r-abbina');
-  ctx.stage.append(prompt(upper(ex.q.it), ids), h('div', { class: 'r-people' }, ...people), grid, nav);
-  A.playSeq(ids, 300);
+  ctx.stage.append(prompt(upper(ex.q.it), ids), h('div', { class: 'r-people' }, ...people), grid);
 }
 
-function scegli(ex, ctx, nav) {
+function scegli(ex, ctx) {
   const body = h('div', { class: 'r-body' });
   const dots = h('div', { class: 'dots' }, ...ex.questions.map(() => h('i')));
-  ctx.stage.append(dots, body, nav);
+  ctx.stage.append(dots, body);
   const ask = (n) => {
     [...dots.children].forEach((d, i) => d.classList.toggle('on', i === n));
     const { q, correct, wrong } = ex.questions[n];
@@ -193,12 +168,12 @@ function scegli(ex, ctx, nav) {
       return card;
     }));
     body.replaceChildren(prompt(upper(q.it), [id]), grid);
-    A.play(id);
+    if (n > 0) A.play(id);   // 答对第一题后已经在答题, 下一题直接读出来
   };
   ask(0);
 }
 
-function vero(ex, ctx, nav) {
+function vero(ex, ctx) {
   let solved = 0;
   const rows = ex.statements.map((s, n) => {
     const row = h('div', { class: 'r-claim' }, sentenceLine(s.it, statementAudio(ctx.story, n)));
@@ -220,6 +195,5 @@ function vero(ex, ctx, nav) {
     return row;
   });
   const id = 'ui-lettura_vero';
-  ctx.stage.append(prompt('È GIUSTA? SÌ O NO?', [id]), h('div', { class: 'r-claims' }, ...rows), nav);
-  A.play(id);
+  ctx.stage.append(prompt('È GIUSTA? SÌ O NO?', [id]), h('div', { class: 'r-claims' }, ...rows));
 }

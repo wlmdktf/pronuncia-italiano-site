@@ -170,10 +170,11 @@ img.picture-visual { object-fit: contain; }
 .bg-festa { background: radial-gradient(circle at 15% 22%, #ff9ab0 0 7px, transparent 8px), radial-gradient(circle at 30% 12%, #ffd166 0 7px, transparent 8px),
   radial-gradient(circle at 72% 12%, #7cc9f0 0 7px, transparent 8px), radial-gradient(circle at 88% 22%, #a8dd8c 0 7px, transparent 8px), linear-gradient(#f7e6ff 0 72%, #ffd9e4 72%); }
 .r-stage { justify-content: flex-start; }
-.r-page { width: 100%; max-width: 760px; margin: auto; display: grid; gap: clamp(12px, 2vh, 22px); }
+.r-page { width: 100%; max-width: 760px; margin: auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(12px, 2vh, 22px); }
 .r-head { display: grid; gap: 10px; justify-items: center; align-content: center; }
 .r-title { font-size: clamp(24px, 5.2vw, 40px); font-weight: 900; color: #d9622b; letter-spacing: 1px; line-height: 1.15; }
-.r-lines { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(8px, 1.4vh, 14px); align-content: center; }
+.r-lines { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(8px, 1.3vh, 13px); align-content: center; background: #fff; border-radius: 24px; padding: 16px 18px; box-shadow: 0 4px 0 #e2d9f5; }
+.r-ex { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: center; gap: clamp(10px, 1.6vh, 16px); min-width: 0; }
 .r-line { display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 20px; padding: 6px 8px 6px 6px; box-shadow: 0 4px 0 #e2d9f5; }
 .r-line.playing { background: #fff6d9; box-shadow: 0 4px 0 #f4d06f; }
 .r-say { flex: 1; min-width: 0; text-align: left; padding: 8px; }
@@ -188,7 +189,7 @@ img.picture-visual { object-fit: contain; }
 .r-who { border-color: var(--ring); }
 .r-who.on { background: var(--ring); color: #fff; }
 .r-who .picture-visual { background: #fff; }
-.r-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: min(560px, 100%); }
+.r-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; width: min(560px, 100%); }
 .r-grid.n4 { grid-template-columns: repeat(2, 1fr); width: min(400px, 100%); }
 .r-grid .pick-card { border: 5px solid transparent; padding: 8px 4px; }
 .r-grid .pick-card.ok { border-color: var(--ring); }
@@ -200,20 +201,32 @@ img.picture-visual { object-fit: contain; }
 .r-claim.ok .r-answer { opacity: .3; }
 .r-claim.ok .r-answer.on { opacity: 1; background: #2f9e6e; color: #fff; box-shadow: 0 4px 0 #1d6e4b; }
 .r-answer.no { animation: shake .5s; }
-.round-btn.hint, .r-who.hint { animation: pulse .6s 2; }
-.r-modal { width: min(720px, 94vw); padding: 20px 10px; }
-.r-modal .r-line { gap: 6px; }
-.r-modal .r-title { font-size: clamp(22px, 4vw, 30px); }
-@media (min-width: 700px) {
+.r-who.hint { animation: pulse .6s 2; }
+@media (min-width: 700px) {   /* 平板: 图和短文并排, 练习在下面, 一屏放得下 */
+  .r-page { grid-template-columns: 38% minmax(0, 1fr); }
+  .r-ex { grid-column: 1 / -1; }
+  .r-title { font-size: clamp(24px, 3.4vw, 34px); }
+  .r-text { font-size: clamp(20px, 2.7vw, 25px); }
+  .r-prompt.chip { padding: 10px 18px; font-size: 22px; }
+  .r-claims { gap: 10px; }
   .r-claim { grid-template-columns: 1fr auto; align-items: center; gap: 14px; }
-}
-@media (min-width: 900px) and (orientation: landscape) {
-  .r-page { max-width: none; grid-template-columns: 42% 1fr; gap: 26px; }
-  .r-text { font-size: clamp(22px, 2.4vw, 29px); }
-  .r-title { font-size: clamp(26px, 3.2vw, 38px); }
-  .r-abbina { display: grid; grid-template-columns: auto minmax(0, 540px); justify-content: center; align-content: center; gap: 16px 40px; }
-  .r-abbina .r-prompt, .r-abbina .nav-row { grid-column: 1 / -1; justify-self: center; }
+  .r-grid .pick-visual.picture-visual, .r-who .pick-visual.picture-visual { width: 92px; height: 92px; }
+  .r-abbina { grid-template-columns: auto minmax(0, 470px); justify-content: center; align-items: center; column-gap: 34px; }
+  .r-abbina .r-prompt { grid-column: 1 / -1; }
   .r-abbina .r-people { flex-direction: column; }
+}
+@media (min-width: 900px) and (orientation: landscape) {   /* 横屏: 左边短文, 右边练习 */
+  .r-page { max-width: none; grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); grid-template-rows: auto auto; gap: 14px 22px; }
+  .r-ex { grid-column: 2; grid-row: 1 / 3; }
+  .r-head { gap: 6px; }
+  .r-head .r-scene { width: min(100%, 38vh); }
+  .r-text { font-size: clamp(20px, 2.1vw, 25px); }
+  .r-abbina { grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; }
+  .r-abbina .r-grid { gap: 10px; }
+  .r-abbina .r-who { padding: 8px 10px; font-size: 19px; }
+  .r-abbina .r-who .pick-visual.picture-visual { width: 76px; height: 76px; }
+  .r-abbina .pick-visual.picture-visual { width: min(92px, 100%); }
+  .r-claim { grid-template-columns: minmax(0, 1fr); gap: 6px; }
 }
 
 /* ---------- overlay / modals ---------- */

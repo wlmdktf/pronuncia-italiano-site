@@ -25,7 +25,6 @@ function render() {
   if (s.screen === 'speciale') return V.renderSpeciale(s.unitId, s.idx);
   if (s.screen === 'lettura') return R.renderLettura(s.unitId);
   if (s.screen === 'storia') return R.renderStoria(s.unitId, s.idx);
-  if (s.screen === 'esercizio') return R.renderEsercizio(s.unitId, s.idx);
   if (s.screen === 'mix') return V.renderMix(s);
   if (s.screen === 'dettato') return V.renderDettato(s);
   if (s.screen === 'collega') return V.renderCollega(s);
