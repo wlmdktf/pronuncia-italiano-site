@@ -1,6 +1,6 @@
 // 离线缓存 + 版本化更新
 // VERSION 由 deploy.sh 在发布时替换成构建时间戳 (本地开发保持占位符不变)
-const VERSION = '2026-12-22_120226';
+const VERSION = '2026-12-22_131610';
 const CACHE = 'sillabe-' + VERSION;
 const CORE = [
   '.', 'index.html', 'css/style.css',
@@ -35,7 +35,7 @@ self.addEventListener('activate', (e) => {
         let list = [];
         try { list = await (await fetch(listUrl)).json(); } catch {}
         for (const path of list) {
-          try { if (!(await c.match(path))) await c.add(path); } catch {}
+          try { if (!(await c.match(path))) await c.add(new Request(path, { cache: 'no-cache' })); } catch {}   // 同名录音会换内容, 先跟服务器核对
         }
       }
     } catch {}
